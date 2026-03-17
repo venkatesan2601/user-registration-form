@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login Page</title>
+
+<style>
+body{
+    background-color: antiquewhite;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container{
+    width:350px;
+    border:2px solid black;
+    padding:20px;
+    margin:100px auto;
+    background:white;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>Login Form</h2>
+<label>User Name</label>
+<input type="text" id="loginUser"><br><br>
+<label>Password</label>
+<input type="password" id="loginPass"><br><br>
+<button onclick="validateLogin()">Login</button>
+<h3><a href="web page.html">string analyser</h3>
+</div>
+<script>
+function validateLogin()
+{
+    var loginUser = document.getElementById("loginUser").value;
+    var loginPass = document.getElementById("loginPass").value;
+    var storedUser = localStorage.getItem("user");
+    var storedPass = localStorage.getItem("pass");
+
+    if(loginUser == storedUser && loginPass == storedPass)
+    {
+        alert("Login Successful");
+    }
+    else
+    {
+        alert("Invalid Username or Password");
+    }
+}
+</script>
+</body>
+</html>

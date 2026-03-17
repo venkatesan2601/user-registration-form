@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>String analyser</title>
+<style>
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color:antiquewhite;
+}
+.container{
+    width:400px;
+    margin:100px auto;
+    padding:20px;
+    border:3px solid black;
+    background-color:rgb(238, 237, 241);
+    text-align:center;
+    border-radius: 20px;
+}
+
+button{
+    margin:5px;
+    padding:8px 15px;
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>String analyser</h2>
+<input type="text" id="text" placeholder="Enter a string"><br><br>
+<script>
+function toUpper()
+{
+    var str = document.getElementById("text").value;
+    document.getElementById("result").innerHTML = str.toUpperCase();
+}
+function toLower()
+{
+    var str = document.getElementById("text").value;
+    document.getElementById("result").innerHTML = str.toLowerCase();
+}
+function reverseString()
+{
+    var str = document.getElementById("text").value;
+    var rev = str.split("").reverse().join("");
+    document.getElementById("result").innerHTML = rev;
+}
+function countChar()
+{
+    var str = document.getElementById("text").value;
+    document.getElementById("result").innerHTML = "Character Count: " + str.length;
+}
+function stringLength()
+{
+    var str = document.getElementById("text").value;
+    document.getElementById("result").innerHTML = "Length of String: " + str.length;
+}
+</script>
+<button onclick="toUpper()">Uppercase</button>
+<button onclick="toLower()">Lowercase</button>
+<button onclick="reverseString()">Reverse</button>
+<button onclick="countChar()">Count</button>
+<button onclick="stringLength()">Length</button>
+<h3 id="result"></h3>
+</div>
+<h4 style="text-align: center;"><a href="student result.html">student results</h4></a>
+</body>
+</html>

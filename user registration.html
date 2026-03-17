@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>User Registration</title>
+<style>
+body{
+    background-color: antiquewhite;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.container{
+    width:350px;
+    border:2px solid black;
+    padding:10px;
+    margin:70px auto;
+    background:white;
+    border-radius: 20px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>User Registration</h2>
+<label>Name:  </label>
+<input type="text" id="name"><br><br>
+<label>Email: </label>
+<input type="text" id="email"><br><br>
+<label>User Name:</label>
+<input type="text" id="username"><br><br>
+<label>Password: </label>
+<input type="password" id="password"><br><br>
+<button onclick="registerUser()">Register</button>
+<h3><a href="login validation form.html"> already registered? login</h3></a>
+</div>
+<script>
+function registerUser()
+{
+     var username = document.getElementById("name").value;
+      var username = document.getElementById("email").value;
+       var username = document.getElementById("username").value;
+    var password = document.getElementById("password").value;
+
+    if(username=="" || password=="")
+    {
+        alert("Please fill all fields");
+        return false;
+    }
+
+    localStorage.setItem("user",username);
+    localStorage.setItem("pass",password);
+    alert("Registration Successful");
+}
+</script>
+</body>
+</html>
